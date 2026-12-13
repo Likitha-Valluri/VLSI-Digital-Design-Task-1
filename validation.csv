@@ -1,0 +1,4 @@
+validation_id,description,reset,enable,input_a,input_b,expected_output,observed_output,result,evidence
+V01,All inputs LOW,0,0,0,0,0,0,PASS,Simulation test 0 (0000)
+V02,Valid active condition,0,1,1,1,1,1,PASS,Simulation test 7 (0111)
+V03,Reset HIGH with other inputs HIGH,1,1,1,1,0,0,PASS,Simulation test 15 (1111)
