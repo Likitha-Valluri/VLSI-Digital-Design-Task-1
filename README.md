@@ -17,27 +17,7 @@ The digital controller consists of four input signals and one output signal.
 | input_b  | Second data input        |
 | output_y | Controller output        |
 
-### 3. Truth Table
-
-| Reset | Enable | A | B | Output Y |
-| 0     | 0      | 0 | 0 | 0        |
-| 0     | 0      | 0 | 1 | 0        |
-| 0     | 0      | 1 | 0 | 0        |
-| 0     | 0      | 1 | 1 | 0        |
-| 0     | 1      | 0 | 0 | 0        |
-| 0     | 1      | 0 | 1 | 0        |
-| 0     | 1      | 1 | 0 | 0        |
-| 0     | 1      | 1 | 1 | 1        |
-| 1     | 0      | 0 | 0 | 0        |
-| 1     | 0      | 0 | 1 | 0        |
-| 1     | 0      | 1 | 0 | 0        |
-| 1     | 0      | 1 | 1 | 0        |
-| 1     | 1      | 0 | 0 | 0        |
-| 1     | 1      | 0 | 1 | 0        |
-| 1     | 1      | 1 | 0 | 0        |
-| 1     | 1      | 1 | 1 | 0        |
-
-### 4. Boolean Expression
+### 3. Boolean Expression
 
 The derived Boolean expression is:
 
@@ -45,7 +25,7 @@ The derived Boolean expression is:
 
 The output becomes HIGH only when reset is LOW and enable, input_a and input_b are HIGH.
 
-### 5. Design Implementation
+### 4. Design Implementation
 
 The design was implemented using Verilog HDL.
 
@@ -53,14 +33,14 @@ Design file: `controller.v`
 
 The circuit uses a continuous assignment statement to implement the combinational logic.
 
-### 6. Tools Used
+### 5. Tools Used
 
 - EDA Playground
 - Icarus Verilog Simulator
 - Verilog HDL
 - GitHub for project hosting
 
-### 7. Clock and Reset Assumptions
+### 6. Clock and Reset Assumptions
 
 - The design is combinational and does not require a clock signal.
 - Reset is active HIGH.
@@ -68,7 +48,7 @@ The circuit uses a continuous assignment statement to implement the combinationa
 - When reset is LOW, the output depends on enable, input_a and input_b.
 - All inputs are assumed to be binary values (0 or 1).
 
-### 8. Simulation and Verification
+### 7. Simulation and Verification
 
 A Verilog testbench was developed to verify all possible combinations of the four binary input signals.
 
@@ -81,7 +61,7 @@ Simulation results:
 
 The observed output matched the expected output for all 16 test cases.
 
-### 9. Validation
+### 8. Validation
 
 Three validation cases were checked using the simulation results:
 
@@ -90,14 +70,14 @@ Three validation cases were checked using the simulation results:
 | Valid active condition            | 1        | 1        | PASS   |
 | Reset HIGH, all other inputs HIGH | 0        | 0        | PASS   |
 
-### 10. Assumptions and Limitations
+### 9. Assumptions and Limitations
 
 - Only binary input combinations are considered.
 - Missing and invalid input handling is not defined by the supplied binary dataset.
 - Clocked behaviour is not implemented because the specified logic is combinational.
 - The design has been verified through simulation, not physical hardware testing.
 
-### 11. Conclusion
+### 10. Conclusion
 
 The digital controller logic was successfully specified and implemented using Verilog HDL.
 
